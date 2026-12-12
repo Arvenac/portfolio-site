@@ -2,6 +2,12 @@ import React from 'react';
 
 const projects = [
   {
+    title: 'Retail Sales & Operations Analytics',
+    desc: 'Built a Python ETL pipeline for 2,037 synthetic retail records and validated Power BI metrics against SQL queries.',
+    tech: ['Python', 'pandas', 'SQL', 'Power BI'],
+    link: 'https://github.com/Arvenac/retail-sales-analytics',
+  },
+  {
     title: 'Inventory Management System (SQL)',
     desc: 'Relational schema, sample data, analytics queries (joins, windows), and constraints.',
     tech: ['MySQL', 'SQL', 'ERD'],
